@@ -28,7 +28,6 @@ class _TasbehTabState extends State<TasbehTab> {
           SafeArea(
             child: Column(
               children: [
-               
                 Image.asset(
                   Assets.images.appimg.quranheader.path,
                   width: double.infinity,

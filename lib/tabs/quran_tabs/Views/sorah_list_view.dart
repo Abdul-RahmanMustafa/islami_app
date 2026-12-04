@@ -31,7 +31,7 @@ class SorahListView extends StatelessWidget {
         ? Expanded(
             child: Center(
               child: Text(
-                'No Surs Found',
+                'No Suras Found',
                 style: TextStyle(
                   color: Colors.white,
                   fontFamily: "Jannah",
@@ -46,7 +46,7 @@ class SorahListView extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  "Sorah List",
+                  "Sura List",
                   style: TextStyle(
                     color: Colors.white,
                     fontFamily: "Jannah",

@@ -17,7 +17,8 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'ISlamiApp',
+      debugShowCheckedModeBanner: false,
+      title: 'IslamiApp',
       routes: {
         SuraDetailsScreen.routeName: (_) => SuraDetailsScreen(),
         HomeScreen.routeName: (_) => HomeScreen(),
